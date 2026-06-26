@@ -10,18 +10,18 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a B.Eng. student in Intelligent Manufacturing Engineering at Tongji University, Shanghai. My work focuses on smart manufacturing and industrial AI, with a particular interest in embodied AI for physical tasks, robotics and intelligent systems, learning-based perception, planning, and decision-making, and vision-language models for industrial inspection.
+I am a B.Eng. student in Intelligent Manufacturing Engineering at Tongji University, Shanghai. My work focuses on physical AI for manufacturing, autonomous mobile robots, multi-robot coordination, learning-based perception, planning, and control, and vision-language models for industrial inspection.
 
-I am especially interested in building deployable intelligent systems that connect perception, reasoning, planning, and control in manufacturing environments. My recent research spans robotic simulation and manipulation for intelligent construction, ROS-based mobile robot navigation, and multimodal inspection agents for industrial defect detection.
+I am especially interested in building deployable intelligent systems that connect perception, reasoning, planning, and control in manufacturing environments. My recent work spans robotic simulation and manipulation for intelligent construction, ROS-based mobile robot navigation, multimodal inspection agents for industrial defect detection, and AMR algorithms for warehouse robotics.
 
 <span class='anchor' id='research-interests'></span>
 
 # Research Interests
 
-- Smart Manufacturing and Industrial AI
-- Embodied AI for physical tasks
-- Robotics, intelligent systems, and sim-to-real transfer
-- Learning-based perception, planning, and decision-making
+- Physical AI for manufacturing
+- Autonomous mobile robots and multi-robot coordination
+- Robotics, intelligent systems, and sim-to-real validation
+- Learning-based perception, planning, and control
 - Vision-language models for industrial inspection and defect localization
 
 <span class='anchor' id='education'></span>
@@ -75,19 +75,51 @@ I am especially interested in building deployable intelligent systems that conne
 
 # Industry Experience
 
-**Digital Product Manager, [Hesai Technology](https://www.hesaitech.com/)**  
-*Shanghai, China, Jan 2026 - Apr 2026*
+<div class="industry-item" markdown="1">
+<img class="industry-logo" src="images/company/quicktron.png" alt="Quicktron Robotics logo">
+<div markdown="1">
 
-- Digitalized the MES equipment inspection lifecycle, including configurable inspection templates, automated task creation and assignment, formula-driven validation against thresholds, and structured review-and-approval flows.
-- Modeled parallel electrical testing routes for the Sharpa dexterous hand in MES, reducing monthly idle waiting time by 15 hours and improving line throughput.
-- Developed an AI-driven CRM automation module for natural-language order, shipment, and delivery-status queries.
+**AI Algorithm Engineer, [Quicktron Robotics](https://www.quicktron.com/) — AMR Full-Stack Algorithms**  
+*Shanghai, China, Jun 2026 - Present*
+
+- Develop order batching and wave-planning algorithms for warehouse AMR systems, connecting business orders to executable task groups, priorities, and robot assignments.
+- Model task dependencies and execution links and contribute to the Task-to-Path pipeline, where global routes and waypoint-level constraints are updated from runtime system state.
+- Work on perception-informed path adaptation, including collision-risk evaluation, local path correction, and escalation to global replanning when routes become blocked.
+- Expanding responsibilities toward LiDAR perception, localization, motion planning, control, and multi-robot coordination as part of end-to-end AMR algorithm development.
+
+</div>
+</div>
+
+<div class="industry-item" markdown="1">
+<img class="industry-logo" src="images/company/hesai.png" alt="Hesai Technology logo">
+<div markdown="1">
+
+**Product Manager, [Hesai Technology](https://www.hesaitech.com/) — AI and Manufacturing Digitalization**  
+*Shanghai, China, Jan 2026 - Present*
+
+- Developed a conversational AI CRM assistant with Cursor and Playwright MCP, rapidly integrating internal interfaces to support natural-language queries on order status, shipment progress, and estimated delivery dates.
+- Conducted on-site research at Shanghai and Hangzhou factories and led product design and process redesign for visitor management, equipment inspection, and continuous-improvement systems.
+- Built the equipment-inspection workflow from template configuration and task generation through formula-based validation, review, and completion; also modeled parallel PIP/DIP test routes that reduced monthly idle waiting time by 15 hours.
+
+</div>
+</div>
+
+<div class="industry-item" markdown="1">
+<img class="industry-logo" src="images/company/maersk.png" alt="Maersk logo">
+<div markdown="1">
 
 **Digital Transformation Intern, [Maersk](https://www.maersk.com/)**  
 *Shanghai, China, Jun 2025 - Dec 2025*
 
-- Developed an AI-driven procurement analysis pipeline using LLM-based workflows to extract structured data from supplier quotations and integrated ChromaDB for semantic retrieval.
-- Applied Total Cost of Ownership modeling for supplier evaluation, contributing to a 15% improvement in procurement decision efficiency.
-- Built automated feedback and analytics workflows in Power Automate and Power BI to support data-driven supply-chain monitoring.
+- Built an AI quotation-analysis system that extracted key fields from unstructured documents, used ChromaDB for supplier-quotation retrieval, and applied TCO models for standardized comparison, improving procurement decision efficiency by 15%.
+- Developed an end-to-end supplier management platform with Power Automate for feedback collection, AI-based synthesis of supplier and project-manager feedback, and Power BI dashboards for procurement progress and supplier performance.
+
+</div>
+</div>
+
+<div class="industry-item" markdown="1">
+<img class="industry-logo" src="images/company/sapien.png" alt="Sapien AI logo">
+<div markdown="1">
 
 **Data Project Manager, [Sapien AI](https://www.sapien.io/)**  
 *Beijing, China, Dec 2023 - Sep 2024*
@@ -95,15 +127,17 @@ I am especially interested in building deployable intelligent systems that conne
 - Managed large-scale AI data projects, including MathGPT and autonomous-driving point-cloud annotation.
 - Designed semi-automated annotation pipelines, quality-evaluation frameworks, and a real-time progress monitoring and anomaly detection system, contributing to an 8% improvement in annotation accuracy.
 
+</div>
+</div>
+
 <span class='anchor' id='skills'></span>
 
 # Skills
 
-- **Programming:** Python, C++, JavaScript, ROS, MATLAB
-- **AI and ML:** Deep Learning, Computer Vision, LLMs, Vision-Language Models, Explainable AI, RAG
-- **Robotics:** Kinematics, Motion Planning, SLAM, MPC, Sim-to-Real Transfer, Embodied AI
-- **Simulation:** NVIDIA Isaac Sim, MuJoCo, ROS2, Synthetic Data Generation
-- **Manufacturing:** Smart Manufacturing, MES Systems, Industrial AI, Process Optimization
+- **Programming:** Python, C++, ROS/ROS2, MATLAB, JavaScript
+- **Robotics:** LiDAR Perception, SLAM, Localization, Motion Planning, MPC, Multi-Robot Coordination
+- **AI and Simulation:** Computer Vision, LLM/VLM Agents, Deep Learning, NVIDIA Isaac Sim, MuJoCo
+- **Manufacturing:** AMR Systems, Order Batching, Smart Manufacturing, MES, Process Optimization
 
 <span class='anchor' id='awards'></span>
 
