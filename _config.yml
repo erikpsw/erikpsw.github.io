@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Shiwei Pan"
-description              : "B.Eng. student at Tongji University working on smart manufacturing, industrial AI, robotics, and multimodal inspection systems."
+description              : "AI Engineer at Quicktron Robotics (Tongji '26) working on AMR planning algorithms, physical AI for manufacturing, and multimodal inspection systems."
 repository               : "erikpsw/erikpsw.github.io"
 url                      : "https://erikpsw.github.io"
 google_scholar_stats_use_cdn : false
@@ -24,9 +24,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Shiwei Pan"
   avatar           : "images/avatar.jpg"
-  bio              : "B.Eng. Student, Intelligent Manufacturing Engineering<br>Tongji University"
+  bio              : "AI Engineer, Quicktron Robotics<br>B.Eng., Tongji University '26"
   location         : "Shanghai, China"
-  employer         :
+  employer         : "Quicktron Robotics"
   pubmed           : 
   googlescholar    :
   email            : "imshiweipan@gmail.com"

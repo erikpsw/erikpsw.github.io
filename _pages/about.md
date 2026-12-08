@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a B.Eng. student in Intelligent Manufacturing Engineering at Tongji University, Shanghai. My work focuses on physical AI for manufacturing, autonomous mobile robots, multi-robot coordination, learning-based perception, planning, and control, and vision-language models for industrial inspection.
+I am an AI Engineer at Quicktron Robotics in Shanghai, working on AMR planning algorithms. I received my B.Eng. in Intelligent Manufacturing Engineering from Tongji University in June 2026. My work focuses on physical AI for manufacturing, autonomous mobile robots, multi-robot coordination, learning-based perception, planning, and control, and vision-language models for industrial inspection.
 
 I am especially interested in building deployable intelligent systems that connect perception, reasoning, planning, and control in manufacturing environments. My recent work spans robotic simulation and manipulation for intelligent construction, ROS-based mobile robot navigation, multimodal inspection agents for industrial defect detection, and AMR algorithms for warehouse robotics.
 
@@ -46,7 +46,7 @@ I am especially interested in building deployable intelligent systems that conne
 - Integrated perception, mapping, planning, and control into deployable end-to-end embodied workflows, and contributed to technical documentation and publication-oriented research outputs.
 
 **Undergraduate Thesis, Multimodal Inspection Agent for Industrial Defect Detection**  
-*Tongji University, 2025 - Present*
+*Tongji University, 2025 - Jun 2026*
 
 - Designed a multimodal inspection pipeline integrating task understanding, ROI localization, promptable segmentation, and structured result interpretation using vision-language models.
 - Proposed an LLM-based adaptive routing strategy for segmentation method selection, enabling dynamic switching between text-prompt-driven and ROI-guided approaches for fine-grained defect localization.
@@ -79,13 +79,12 @@ I am especially interested in building deployable intelligent systems that conne
 <img class="industry-logo" src="images/company/quicktron.png" alt="Quicktron Robotics logo">
 <div markdown="1">
 
-**AI Algorithm Engineer, [Quicktron Robotics](https://www.quicktron.com/) — AMR Full-Stack Algorithms**  
-*Shanghai, China, Jun 2026 - Present*
+**AI Algorithm Engineer, [Quicktron Robotics](https://www.quicktron.com/) — AMR Algorithms**  
+*Shanghai, China, Jul 2026 - Present*
 
-- Develop order batching and wave-planning algorithms for warehouse AMR systems, connecting business orders to executable task groups, priorities, and robot assignments.
-- Model task dependencies and execution links and contribute to the Task-to-Path pipeline, where global routes and waypoint-level constraints are updated from runtime system state.
-- Work on perception-informed path adaptation, including collision-risk evaluation, local path correction, and escalation to global replanning when routes become blocked.
-- Expanding responsibilities toward LiDAR perception, localization, motion planning, control, and multi-robot coordination as part of end-to-end AMR algorithm development.
+- Optimize path planning algorithms across multiple AMR product lines, including forward and reverse A* search over map-code, robot-orientation, and rack-orientation states, with heuristic and transition costs that preserve kinematic and operational feasibility.
+- Build a MuJoCo-based robot simulation platform covering task dispatch, motion control, signal handling, communication interfaces, and real-time visualization, enabling rapid debugging, validation, and optimization of planning and control algorithms.
+- Optimize the motion-command dispatch pipeline and on-robot execution to improve motion stability and positioning accuracy on real AMRs; work on obstacle-avoidance algorithms for safe and reliable operation in dynamic warehouse environments.
 
 </div>
 </div>
@@ -95,11 +94,10 @@ I am especially interested in building deployable intelligent systems that conne
 <div markdown="1">
 
 **Product Manager, [Hesai Technology](https://www.hesaitech.com/) — AI and Manufacturing Digitalization**  
-*Shanghai, China, Jan 2026 - Present*
+*Shanghai, China, Jan 2026 - Apr 2026*
 
-- Developed a conversational AI CRM assistant with Cursor and Playwright MCP, rapidly integrating internal interfaces to support natural-language queries on order status, shipment progress, and estimated delivery dates.
-- Conducted on-site research at Shanghai and Hangzhou factories and led product design and process redesign for visitor management, equipment inspection, and continuous-improvement systems.
-- Built the equipment-inspection workflow from template configuration and task generation through formula-based validation, review, and completion; also modeled parallel PIP/DIP test routes that reduced monthly idle waiting time by 15 hours.
+- Conducted on-site research at Shanghai and Hangzhou factories and translated production needs into digital workflows for equipment inspection, continuous improvement, and manufacturing operations.
+- Designed an end-to-end inspection workflow with task generation, formula-based validation, review, and completion; modeled parallel PIP/DIP test routes that reduced monthly idle waiting time by 15 hours.
 
 </div>
 </div>
